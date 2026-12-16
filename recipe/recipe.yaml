@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.13.1"
+  version: "26.12.0"
 
 package:
   name: conda-pypi
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/c/conda-pypi/conda_pypi-${{ version }}.tar.gz
-  sha256: e82817d8295d535aa22f09e3c9bc38ddaf7c73c082daffdb6325898b131dd0ba
+  sha256: d3e451457ffea98a446aadb2b95506733446c65989f4ba36e6eb8c118da509a9
 
 build:
   # can't be noarch because we can't place EXTERNALLY-MANAGED in stdlib (first level is site-packages)
@@ -32,7 +32,7 @@ requirements:
   run:
     - python >=${{ python_min }}
     - packaging
-    - unearth
+    - unearth >=0.19
     - python-build
     - python-installer >=1.0
     - platformdirs
